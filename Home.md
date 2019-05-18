@@ -28,15 +28,15 @@ Examples:
 
 withdrawal from your checking account:
 
-Cash On Hand  |   100  |   Checking Account  |     Cash Witdrawal Bank Of the Banks
+Cash On Hand  ->   100  ->   Checking Account  ->     Cash Witdrawal Bank Of the Banks
 
-If "Accounted" is unchecked - thetransaction is ignored in calculations
+If "Accounted" is unchecked - the transaction is ignored in calculations
 
 ---
 
 Initial setup of checking account:
 
-Checking Account |   1500  | Other   |    Open Checking account in bank of the Banks
+Checking Account ->   1500  -> Other   ->    Open Checking account in bank of the Banks
 
 ---------------
 
@@ -53,3 +53,5 @@ and at the bottom the current Balance
 * Text search --> Search through all the transactions
 
 ---
+
+Author is not accountable for any data loss or damages if you use the software. Use the software on your own risk. 
