@@ -27,7 +27,7 @@ Tiny accounting app for basic tracking of personal finances. Running on LAMP sta
 
 If "Accounted" is unchecked - the transaction is ignored in calculations
 
-![entry](images/entry.png)
+![entry](https://github.com/jet-/tinyacc/blob/master/images/entry.png)
 
 Do an initial data entry to initialise the data - for example loading your bank accounts/cards and cash, I am doing it by: 
 
