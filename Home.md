@@ -27,6 +27,7 @@ Tiny accounting app for basic tracking of personal finances. Running on LAMP sta
 
 If "Accounted" is unchecked - the transaction is ignored in calculations
 
+
 ![entry](https://github.com/jet-/tinyacc/blob/master/images/entry.png)
 
 Do an initial data entry to initialise the data - for example loading your bank accounts/cards and cash, I am doing it by: 
@@ -72,6 +73,8 @@ and at the bottom the current Balance
 * Statistics --> View the account ballance through months and years
 
 * Expenses/Revenue --> To see an report with chart representation 
+
+![entry](https://github.com/jet-/tinyacc/blob/master/images/expenses.png)
 
 * Mortgage --> Calculation on your mortgage
 
